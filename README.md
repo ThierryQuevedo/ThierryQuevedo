@@ -56,24 +56,34 @@ const thierry = {
 
 **Front-end**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&amp;theme=light" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS">
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&amp;theme=dark"><img src="https://skillicons.dev/icons?i=html&amp;theme=light" alt="HTML" title="HTML" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&amp;theme=dark"><img src="https://skillicons.dev/icons?i=css&amp;theme=light" alt="CSS" title="CSS" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&amp;theme=dark"><img src="https://skillicons.dev/icons?i=js&amp;theme=light" alt="JavaScript" title="JavaScript" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&amp;theme=dark"><img src="https://skillicons.dev/icons?i=react&amp;theme=light" alt="React" title="React" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&amp;theme=dark"><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=light" alt="Next.js" title="Next.js" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&amp;theme=dark"><img src="https://skillicons.dev/icons?i=tailwind&amp;theme=light" alt="Tailwind CSS" title="Tailwind CSS" width="46" height="46"></picture>
+</p>
 
 **Back-end &amp; programação**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,java,python,php,cs,postgres&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=nodejs,java,python,php,cs,postgres&amp;theme=light" alt="Node.js, Java, Python, PHP, C#, PostgreSQL">
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&amp;theme=dark"><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=light" alt="Node.js" title="Node.js" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&amp;theme=dark"><img src="https://skillicons.dev/icons?i=java&amp;theme=light" alt="Java" title="Java" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&amp;theme=dark"><img src="https://skillicons.dev/icons?i=python&amp;theme=light" alt="Python" title="Python" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&amp;theme=dark"><img src="https://skillicons.dev/icons?i=php&amp;theme=light" alt="PHP" title="PHP" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs&amp;theme=dark"><img src="https://skillicons.dev/icons?i=cs&amp;theme=light" alt="C#" title="C#" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&amp;theme=dark"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=light" alt="PostgreSQL" title="PostgreSQL" width="46" height="46"></picture>
+</p>
 
 **Design &amp; ferramentas**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,git,github,githubactions&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=figma,git,github,githubactions&amp;theme=light" alt="Figma, Git, GitHub, GitHub Actions">
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&amp;theme=dark"><img src="https://skillicons.dev/icons?i=figma&amp;theme=light" alt="Figma" title="Figma" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&amp;theme=dark"><img src="https://skillicons.dev/icons?i=git&amp;theme=light" alt="Git" title="Git" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&amp;theme=dark"><img src="https://skillicons.dev/icons?i=github&amp;theme=light" alt="GitHub" title="GitHub" width="46" height="46"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&amp;theme=dark"><img src="https://skillicons.dev/icons?i=githubactions&amp;theme=light" alt="GitHub Actions" title="GitHub Actions" width="46" height="46"></picture>
+</p>
 
 Também tenho conhecimentos em APIs REST, SQL, Drizzle ORM, design responsivo, Scrum e Kanban.
 
